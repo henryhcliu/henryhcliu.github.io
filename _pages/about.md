@@ -65,7 +65,8 @@ Publications
 ======
 ### Featured Publications
 
-{% assign featured_publication_paths = "/publication/2026-06-arXiv|/publication/2026-02-arXiv|/publication/2026-03-arXiv-1|/publication/2025-06-IROS-2|/publication/2025-06-IROS-1|/publication/2025-03-T-ITS|/publication/2024-04-T-IV" | split: "|" %}
+{% comment %}Preserve existing featured selections, including preprints; add first-author journal and conference publications from 2022–2026.{% endcomment %}
+{% assign featured_publication_paths = "/publication/2026-06-arXiv|/publication/2026-02-arXiv|/publication/2026-03-arXiv-1|/publication/2025-11-ITSC|/publication/2025-06-IROS-2|/publication/2025-06-IROS-1|/publication/2025-03-T-ITS|/publication/2024-04-T-IV|/publication/2024-03-IV24|/publication/2023-12-ROBIO" | split: "|" %}
 <div class="publication-list" role="list">
   {% for featured_path in featured_publication_paths %}
     {% assign post = site.publications | where: "permalink", featured_path | first %}
